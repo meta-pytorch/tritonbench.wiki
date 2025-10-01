@@ -1,1 +1,1 @@
-Welcome to the TritonBench wiki!
+# Welcome to the TritonBench wiki!
