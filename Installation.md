@@ -1,5 +1,3 @@
-# TritonBench Installation Guide
-
 We manage TritonBench install with `install.py`.
 
 ## Basic Usage
