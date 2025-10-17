@@ -39,7 +39,7 @@ The `--cudagraph` option also works with `--metrics kineto_trace`, which
 collects the Kineto trace when launching the kernel with CUDA Graph. However,
 note that not all kernels will work with CUDA Graph enabled.
 
-## Latency: `--warmup <MS>`, `--rep <MS>` and `--sleep <SEC>`
+### Latency: `--warmup <MS>`, `--rep <MS>` and `--sleep <SEC>`
 
 There are three run time options that can also affect the latency measurement: `--warmup`, `--rep` and `--sleep`.
 
