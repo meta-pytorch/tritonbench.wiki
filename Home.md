@@ -2,4 +2,4 @@
 
 ## Getting Started
 
-* Installation
+* [Installation](https://github.com/meta-pytorch/tritonbench/wiki/Installation)
