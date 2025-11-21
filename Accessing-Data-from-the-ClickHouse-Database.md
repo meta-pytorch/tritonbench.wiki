@@ -1,5 +1,7 @@
 # ClickHouse Database
 
+Users could access to the benchmark data from ClickHouse through PyTorch HUD API.
+
 
 # An example of ClickHouse REST request
 
