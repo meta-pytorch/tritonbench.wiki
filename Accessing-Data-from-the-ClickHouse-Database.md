@@ -8,6 +8,12 @@ We use the `oss_benchmark_v3` ClickHouse Database schema to store the benchmark 
 
 https://github.com/pytorch/test-infra/blob/main/clickhouse_db_schema/oss_ci_benchmark_v3_materialized_views/schema.sql
 
+To query the database, we support the following queries:
+
+https://github.com/pytorch/test-infra/tree/main/torchci/clickhouse_queries/tritonbench_benchmark_branches
+
+https://github.com/pytorch/test-infra/tree/main/torchci/clickhouse_queries/tritonbench_benchmark
+
 ## An example of ClickHouse REST request
 
 Here is the decoded form:
