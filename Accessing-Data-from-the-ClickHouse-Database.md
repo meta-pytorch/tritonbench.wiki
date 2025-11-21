@@ -2,8 +2,13 @@
 
 Users could access to the benchmark data from ClickHouse through PyTorch HUD API.
 
+## Database Schema
 
-# An example of ClickHouse REST request
+We use the `oss_benchmark_v3` ClickHouse Database schema to store the benchmark results:
+
+https://github.com/pytorch/test-infra/blob/main/clickhouse_db_schema/oss_ci_benchmark_v3_materialized_views/schema.sql
+
+## An example of ClickHouse REST request
 
 Here is the decoded form:
 
