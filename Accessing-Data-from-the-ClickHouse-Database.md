@@ -1,1 +1,1 @@
-# ClickHouse Databasehttps://github.com/meta-pytorch/tritonbench/wiki/_new
+# ClickHouse Database
